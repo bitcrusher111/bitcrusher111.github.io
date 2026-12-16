@@ -13,7 +13,39 @@
       "pick": {
         "projects/engeldervernichtung": true,
         "projects/hardbreak": true,
-        "projects/gott": true
+        "projects/gott": false
+      }
+    },
+    {
+      "title": "music production",
+      "items": [
+        {
+          "id": "candid",
+          "title": "candid",
+          "year": "",
+          "role": "",
+          "text": "Under my first name, I release tracks influenced by a variety of bass-heavy genres, as well as ambient music. This is where I experiment with new ways of shaping and processing sound, exploring different approaches to texture, rhythm, and sonic space.",
+          "bandcamp": [
+            {
+              "src": "https://bandcamp.com/EmbeddedPlayer/album=3616600469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1346777750/transparent=true/",
+              "label": "CRTTR-CLB-003 by dataflex",
+              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-003"
+            },
+            {
+              "src": "https://bandcamp.com/EmbeddedPlayer/album=1043847182/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3051537641/transparent=true/",
+              "label": "CRTTR-CLB-008 by candid",
+              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-008"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "sources": [
+        "projects:collectives"
+      ],
+      "new_on": false,
+      "pick": {
+        "projects/prixgaranti": true
       }
     },
     {
@@ -53,37 +85,6 @@
       "pick": {
         "freelancing/sprachenland": true,
         "freelancing/audiobreeze": true
-      }
-    },
-    {
-      "title": "music production",
-      "items": [
-        {
-          "title": "candid",
-          "year": "",
-          "role": "",
-          "text": "Under my first name, I release tracks influenced by a variety of bass-heavy genres, as well as ambient music. This is where I experiment with new ways of shaping and processing sound, exploring different approaches to texture, rhythm, and sonic space.",
-          "bandcamp": [
-            {
-              "src": "https://bandcamp.com/EmbeddedPlayer/album=3616600469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1346777750/transparent=true/",
-              "label": "CRTTR-CLB-003 by dataflex",
-              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-003"
-            },
-            {
-              "src": "https://bandcamp.com/EmbeddedPlayer/album=1043847182/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3051537641/transparent=true/",
-              "label": "CRTTR-CLB-008 by candid",
-              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-008"
-            }
-          ],
-          "links": []
-        }
-      ],
-      "sources": [
-        "projects:collectives"
-      ],
-      "new_on": false,
-      "pick": {
-        "projects/prixgaranti": true
       }
     }
   ],

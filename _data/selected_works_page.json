@@ -22,18 +22,53 @@
           "page": "/theater/hardbreak/",
           "embed": "https://www.youtube.com/embed/GXsdZw4N-lE",
           "links": []
-        },
-        {
-          "title": "GOTT",
-          "year": "2023",
-          "role": "composition, sound design",
-          "text": "Elisabeth Gärtner no longer wants to live after the death of her husband. The 78-year-old requests a prescription for a lethal medication from her medical officer, Dr Brandt. But the doctor does not want to assist a suicide. She does not think it is right to help a healthy person commit suicide - Mrs Gärtner is not ill and is not suffering from severe pain. In an ethics council, legal, medical and theological experts discuss the case as an example and offer a variety of positions and perspectives on the socially controversial topic of euthanasia. Do people have a right to a self-determined death? Who decides on our death? Who does our life belong to - a god, society, our family or just ourselves?\n\nGOTT is a rather text-heavy, dry, and formal piece. I tried to create music that makes the piece more accessible and engaging, while also add an eerie dimension to it.",
-          "page": "/theater/gott/",
-          "embed": "https://www.youtube.com/embed/w3Edb-5C0WQ",
-          "links": []
         }
       ],
       "text": "Since 2022, I have composed the soundtracks for more than ten theatre productions. Visit my website to discover the full list and explore all my work."
+    },
+    {
+      "title": "music production",
+      "items": [
+        {
+          "id": "candid",
+          "title": "candid",
+          "year": "",
+          "role": "",
+          "text": "Under my first name, I release tracks influenced by a variety of bass-heavy genres, as well as ambient music. This is where I experiment with new ways of shaping and processing sound, exploring different approaches to texture, rhythm, and sonic space.",
+          "bandcamp": [
+            {
+              "src": "https://bandcamp.com/EmbeddedPlayer/album=3616600469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1346777750/transparent=true/",
+              "label": "CRTTR-CLB-003 by dataflex",
+              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-003"
+            },
+            {
+              "src": "https://bandcamp.com/EmbeddedPlayer/album=1043847182/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3051537641/transparent=true/",
+              "label": "CRTTR-CLB-008 by candid",
+              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-008"
+            }
+          ],
+          "links": []
+        },
+        {
+          "title": "PRIX GARANTI",
+          "year": "2021 - today",
+          "role": "producer, bass",
+          "text": "We are the voice of our friends, and our friends are the friends of many.\n\nIn the face of global events, we believe in local solidarity, in the power of art, lyrics, cohesion, shared feelings, and narratives. Our community is very large and very small. We make music for and against it, we shape dreams, sometimes hymns, accompanying people through summer, winter, and sometimes on the highway.\n\nStyle is a means to an end, and we serve and live the stories we sell ourselves.\n\nSince 2021, I have been the producer and bassist of the band Prix Garanti.",
+          "page": "/collectives/prixgaranti/",
+          "embed": "https://www.youtube.com/embed/uV3P9G8OLOM",
+          "spotify": [
+            {
+              "src": "https://open.spotify.com/embed/track/3xZ3ql2ZEoEZpSWhbrYpjR",
+              "label": "Züri"
+            },
+            {
+              "src": "https://open.spotify.com/embed/track/0l39G6Jjf5GZVvaKOxMupN",
+              "label": "Hardlife Bern"
+            }
+          ],
+          "links": []
+        }
+      ]
     },
     {
       "title": "solo works",
@@ -124,49 +159,6 @@
         }
       ],
       "text": "As a freelancer, I take on projects ranging from sound design and music production to programming and interactive media."
-    },
-    {
-      "title": "music production",
-      "items": [
-        {
-          "title": "candid",
-          "year": "",
-          "role": "",
-          "text": "Under my first name, I release tracks influenced by a variety of bass-heavy genres, as well as ambient music. This is where I experiment with new ways of shaping and processing sound, exploring different approaches to texture, rhythm, and sonic space.",
-          "bandcamp": [
-            {
-              "src": "https://bandcamp.com/EmbeddedPlayer/album=3616600469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1346777750/transparent=true/",
-              "label": "CRTTR-CLB-003 by dataflex",
-              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-003"
-            },
-            {
-              "src": "https://bandcamp.com/EmbeddedPlayer/album=1043847182/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3051537641/transparent=true/",
-              "label": "CRTTR-CLB-008 by candid",
-              "url": "https://crttrcollective.bandcamp.com/album/crttr-clb-008"
-            }
-          ],
-          "links": []
-        },
-        {
-          "title": "PRIX GARANTI",
-          "year": "2021 - today",
-          "role": "producer, bass",
-          "text": "We are the voice of our friends, and our friends are the friends of many.\n\nIn the face of global events, we believe in local solidarity, in the power of art, lyrics, cohesion, shared feelings, and narratives. Our community is very large and very small. We make music for and against it, we shape dreams, sometimes hymns, accompanying people through summer, winter, and sometimes on the highway.\n\nStyle is a means to an end, and we serve and live the stories we sell ourselves.\n\nSince 2021, I have been the producer and bassist of the band Prix Garanti.",
-          "page": "/collectives/prixgaranti/",
-          "embed": "https://www.youtube.com/embed/uV3P9G8OLOM",
-          "spotify": [
-            {
-              "src": "https://open.spotify.com/embed/track/3xZ3ql2ZEoEZpSWhbrYpjR",
-              "label": "Züri"
-            },
-            {
-              "src": "https://open.spotify.com/embed/track/0l39G6Jjf5GZVvaKOxMupN",
-              "label": "Hardlife Bern"
-            }
-          ],
-          "links": []
-        }
-      ]
     }
   ],
   "socials": [
